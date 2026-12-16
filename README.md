@@ -76,14 +76,14 @@ Print the complex number x.
 Print the real part of x using x.real.
 Print the imaginary part of x using x.imag.
 💻 Program
-a=int(input())
+~~~a=int(input())
 b=int(input())
 x=complex(a,b)
 print(x)
 print(float(x.real))
-print(float(x.imag))
+print(float(x.imag))~~~
 Output
-image
+## image
 Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
 
